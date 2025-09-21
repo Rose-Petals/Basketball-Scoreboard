@@ -1,0 +1,34 @@
+<html>
+    <head>
+        <link rel = "stylesheet" href = "index.css">
+    </head>
+
+    <body>
+        <div class = "container">
+            <div>
+                <h1>HOME</h1>
+                <div class = "score">
+                    <p id="home-score-el">0</p>
+                </div>
+                <button onclick = "incrementHome1()">+1</button>
+                <button onclick = "incrementHome2()">+2</button>
+                <button onclick = "incrementHome3()">+3</button>
+            </div>
+            <div>
+                <h1>GUEST</h1>
+                <div class = "score">
+                    <p id="guest-score-el">0</p>
+                </div>
+                <button onclick = "incrementGuest1()">+1</button>
+                <button onclick = "incrementGuest2()">+2</button>
+                <button onclick = "incrementGuest3()">+3</button>
+            </div>
+
+        </div>
+
+        <div>
+            <button onclick = "reset()">RESET</button>
+        </div>
+        <script src = "index.js"></script>
+    </body>
+</html>

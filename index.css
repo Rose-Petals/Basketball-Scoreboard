@@ -1,0 +1,49 @@
+body {
+    margin: 25px;
+    text-align: center;
+    background-color: blanchedalmond;
+}
+
+
+.container {
+    display: flex;
+    position: center;
+    justify-content: space-around;
+}
+
+@font-face {
+    font-family: scoreBoardFont;
+    src: url(CursedTimerUlil-Aznm.ttf) format("truetype");
+}
+
+.score {
+    background: #0a0001;
+    font-size: 100px;
+    font-family: scoreBoardFont ;
+    color: #F94F6D;
+    width: 150px;
+    top: 50px;
+    height: 150px;
+    margin: 25px;
+    text-align: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.container button{
+    font-size: small;
+    background: none;
+    width: auto;
+    height: auto;
+}
+
+button{
+    background-color: #fc9803;
+    font-size: medium;
+    width: 100px;
+    height: 25px;
+}
+
